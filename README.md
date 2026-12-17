@@ -1,47 +1,57 @@
 <div align="center">
 
-# yahia lambirki — 0fdeat
+```
+ ██████╗ ███████╗██████╗ ███████╗ █████╗ ████████╗
+██╔═══██╗██╔════╝██╔══██╗██╔════╝██╔══██╗╚══██╔══╝
+██║   ██║█████╗  ██║  ██║█████╗  ███████║   ██║   
+██║   ██║██╔══╝  ██║  ██║██╔══╝  ██╔══██║   ██║   
+╚██████╔╝██║     ██████╔╝███████╗██║  ██║   ██║   
+ ╚═════╝ ╚═╝     ╚═════╝ ╚══════╝╚═╝  ╚═╝  ╚═╝   
+```
 
-**Cybersecurity student • Developer • Pentest / SOC / Linux enthusiast**
+# hey, i'm yahia 
+### cybersec student 
 
-Morocco 🇲🇦 · Casablanca
+</div>
 
-[GitHub](https://github.com/0fdeat) · [PrivEscLinux notes](https://github.com/0fdeat/PrivEscLinux)
+---
+##  My Arsenal
+
+<div align="center">
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![Burp Suite](https://img.shields.io/badge/BurpSuite-FF6633?style=for-the-badge)
+![Web Security](https://img.shields.io/badge/Web_Security-0A66C2?style=for-the-badge)
 
 </div>
 
 ---
 
-## About me
 
-I'm a cybersecurity student and developer from Casablanca, Morocco. I build practical notes, scripts, and labs around:
+<div align="center">
 
-- **Linux privilege escalation** and CTF machines (HTB / THM / PG / labs)
-- **SOC fundamentals**: logs, detection, SIEM, incident response
-- **Python for security**: small tools for parsing, detection, and automation
-- **Web development** and general programming projects
+```
+╔════════════════════════════════════════════╗
+║  "The quieter you become,                  ║
+║   the more you are able to hear."          ║
+║                                            ║
+╚════════════════════════════════════════════╝
+```
 
-My approach is **method over copy/paste**: understand the mechanism, verify manually, document clearly.
 
----
-
-## Featured repositories
-
-| Repository | Description |
-|---|---|
-| [PrivEscLinux](https://github.com/0fdeat/PrivEscLinux) | Practical Linux privilege escalation notes for CTFs, labs, and authorized pentests. |
-| [FileTypeIdentifier](https://github.com/0fdeat/FileTypeIdentifier) | Detect real file types using magic numbers/signatures instead of extensions. |
-| [Python-for-Security](https://github.com/0fdeat/Python-for-Security) | Python scripts and exercises for security tasks. |
-| [Advanced-SOC-](https://github.com/0fdeat/Advanced-SOC-) | Advanced SOC labs and notes: detection, log analysis, SIEM practice, incident response workflows. |
-
----
-
-## Current focus
-
-- Improving and expanding the Linux privilege escalation knowledge base.
-- Practicing SOC/detection workflows.
-- Building small Python security tools.
-
----
-
-> Military-grade discipline. Recon, enumerate, verify, document.
+</div>
